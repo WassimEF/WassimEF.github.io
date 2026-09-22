@@ -36,59 +36,51 @@
       <div class="wrap">
         <div class="hero-eyebrow">Candidature</div>
         <h1>CV &amp; Lettre de motivation</h1>
-        <p class="lede">Un aperçu de mes deux documents, téléchargeables directement au format PDF.</p>
+        <p class="lede">Retrouve ici mon CV et ma lettre de motivation, téléchargeables au format PDF. Survole un document pour en voir un aperçu.</p>
       </div>
     </div>
 
     <section>
       <div class="wrap">
-        <div class="docs-grid">
+        <div class="docs-list">
 
           <!-- CV -->
-          <div class="doc-card">
-            <div class="doc-preview">
-              <object data="assets/cv/CV_Wassim_El_Fellaoui.pdf" type="application/pdf">
-                <div class="doc-preview-empty">
-                  <span>📄 Aperçu du CV</span>
-                  <span>Dépose ton fichier dans assets/cv/CV_Wassim_El_Fellaoui.pdf</span>
-                </div>
-              </object>
-            </div>
-            <div class="doc-body">
-              <h3>Curriculum Vitae</h3>
-              <p>Formation, compétences techniques et parcours scolaire.</p>
-              <div class="doc-actions">
-                <a href="assets/cv/CV_Wassim_El_Fellaoui.pdf" class="btn btn-primary" download>Télécharger le CV</a>
-                <a href="assets/cv/CV_Wassim_El_Fellaoui.pdf" class="btn btn-outline" target="_blank" rel="noopener">Ouvrir</a>
-              </div>
-            </div>
-          </div>
+          <a class="doc-row"
+             href="assets/cv/CV_Wassim_El_Fellaoui.pdf"
+             download
+             data-preview="assets/img/previews/cv-preview.png">
+            <span class="doc-row-icon">📄</span>
+            <span class="doc-row-text">
+              <span class="doc-row-title">Curriculum Vitae</span>
+              <span class="doc-row-sub">Formation, compétences techniques et parcours scolaire — PDF</span>
+            </span>
+            <span class="doc-row-action">Télécharger</span>
+          </a>
 
           <!-- LETTRE DE MOTIVATION -->
-          <div class="doc-card">
-            <div class="doc-preview">
-              <object data="assets/lettre/Lettre_motivation_Wassim_El_Fellaoui.pdf" type="application/pdf">
-                <div class="doc-preview-empty">
-                  <span>✉️ Aperçu de la lettre</span>
-                  <span>Dépose ton fichier dans assets/lettre/Lettre_motivation_Wassim_El_Fellaoui.pdf</span>
-                </div>
-              </object>
-            </div>
-            <div class="doc-body">
-              <h3>Lettre de motivation</h3>
-              <p>Motivations pour la poursuite de mes études et mes candidatures.</p>
-              <div class="doc-actions">
-                <a href="assets/lettre/Lettre_motivation_Wassim_El_Fellaoui.pdf" class="btn btn-primary" download>Télécharger la lettre</a>
-                <a href="assets/lettre/Lettre_motivation_Wassim_El_Fellaoui.pdf" class="btn btn-outline" target="_blank" rel="noopener">Ouvrir</a>
-              </div>
-            </div>
-          </div>
+          <a class="doc-row"
+             href="assets/lettre/Lettre_motivation_Wassim_El_Fellaoui.pdf"
+             download
+             data-preview="assets/img/previews/lm-preview.png">
+            <span class="doc-row-icon">✉️</span>
+            <span class="doc-row-text">
+              <span class="doc-row-title">Lettre de motivation</span>
+              <span class="doc-row-sub">Motivations pour mes études et mes candidatures — PDF</span>
+            </span>
+            <span class="doc-row-action">Télécharger</span>
+          </a>
 
         </div>
+        <p class="docs-hint">Survole un document avec la souris pour en voir un aperçu.</p>
       </div>
     </section>
 
   </main>
+
+  <!-- Bulle d'aperçu flottante -->
+  <div id="doc-preview-bubble" class="doc-preview-bubble" aria-hidden="true">
+    <img src="" alt="">
+  </div>
 
   <footer class="site-footer">
     <div class="wrap">
