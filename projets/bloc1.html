@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloc 1 — Wassim El Fellaoui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="../index.html" class="brand">Wassim <span>El Fellaoui</span></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="../index.html">Accueil</a>
+        <a href="../cv-lettre.html">CV &amp; Lettre</a>
+        <a href="../projets.html" class="active">Projets</a>
+        <a href="../stage.html">Stages</a>
+        <a href="../veille.html">Veille</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="page-header">
+      <div class="wrap">
+        <a href="../projets.html" class="detail-back">← Retour aux projets</a>
+      </div>
+    </div>
+
+    <section style="padding-top:0;">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-number">Bloc 1</div>
+          <h2>Support et mise à disposition de services informatiques</h2>
+          <p class="bloc-intro">
+            Ce bloc regroupe les compétences liées à la gestion du patrimoine
+            informatique d'une organisation : matériel, serveurs, sauvegarde des
+            données et bases de données.
+          </p>
+        </div>
+
+        <!-- Projet 1 : Recensement du parc informatique -->
+        <div class="project-detail-card">
+          <div class="project-tag">Gestion du patrimoine informatique</div>
+          <h3>Recensement du parc informatique</h3>
+
+          <div class="definition-block">
+            <p><strong>Le parc informatique</strong>, c'est l'ensemble des équipements
+            informatiques possédés et utilisés par une organisation : ordinateurs,
+            imprimantes, serveurs, écrans, équipements réseau, etc.</p>
+            <p><strong>Le recensement</strong> (ou inventaire) consiste à répertorier
+            précisément chacun de ces équipements pour connaître à tout moment leur
+            nombre, leur état et leur localisation.</p>
+          </div>
+
+          <p>
+            Nous avons réalisé le recensement complet des ordinateurs de nos trois salles
+            informatiques. Pour chaque poste, nous avons relevé les informations
+            nécessaires à un inventaire exploitable :
+          </p>
+          <ul>
+            <li>Un numéro d'inventaire ou une étiquette unique permettant d'identifier le poste</li>
+            <li>La marque, le modèle et le numéro de série</li>
+            <li>Les caractéristiques techniques : processeur, quantité de RAM, capacité de stockage, système d'exploitation</li>
+            <li>La localisation précise (salle et numéro de poste)</li>
+            <li>L'état de fonctionnement (en service, en panne, à réformer)</li>
+            <li>Les logiciels installés et leurs licences associées</li>
+          </ul>
+          <p>
+            Ce type de recensement sert de base à la gestion du parc au quotidien : il
+            permet d'anticiper le renouvellement du matériel, de suivre les licences
+            logicielles, et de réagir plus vite en cas de panne puisque les
+            caractéristiques du poste sont déjà connues.
+          </p>
+
+          <div class="project-meta">
+            <span class="chip">Gestion de parc</span>
+            <span class="chip">Inventaire</span>
+            <span class="chip">Tableur</span>
+          </div>
+        </div>
+
+        <!-- Projet 2 : RAID -->
+        <div class="project-detail-card">
+          <div class="project-tag">Stockage et sécurisation des données</div>
+          <h3>La technologie RAID</h3>
+
+          <div class="definition-block">
+            <p>
+              <strong>RAID</strong> (Redundant Array of Independent Disks, soit
+              « ensemble redondant de disques indépendants ») est une technologie qui
+              combine plusieurs disques durs physiques pour former une seule unité de
+              stockage logique, dans le but d'améliorer les performances et/ou de
+              protéger les données contre la panne d'un disque.
+            </p>
+          </div>
+
+          <h4>Comment ça fonctionne</h4>
+          <p>
+            Selon le niveau de RAID choisi, les données sont réparties, dupliquées ou
+            accompagnées d'informations de parité entre les disques :
+          </p>
+          <ul>
+            <li><strong>RAID 0 (striping)</strong> : les données sont réparties sur plusieurs disques pour augmenter la vitesse, mais sans aucune redondance — la panne d'un seul disque fait perdre toutes les données.</li>
+            <li><strong>RAID 1 (mirroring)</strong> : les données sont dupliquées à l'identique sur deux disques. Si l'un tombe en panne, l'autre continue de fonctionner.</li>
+            <li><strong>RAID 5</strong> : les données et des informations de parité sont réparties sur au moins trois disques, ce qui permet de reconstruire les données en cas de panne d'un seul disque.</li>
+            <li><strong>RAID 10</strong> : combine RAID 1 et RAID 0, pour cumuler performance et sécurité, au prix d'un nombre de disques plus important.</li>
+          </ul>
+          <p>
+            Le choix du niveau de RAID dépend donc d'un compromis entre performance,
+            sécurité des données et coût en nombre de disques.
+          </p>
+
+          <div class="project-meta">
+            <span class="chip">RAID 0 / 1 / 5 / 10</span>
+            <span class="chip">Stockage</span>
+            <span class="chip">Tolérance de panne</span>
+          </div>
+        </div>
+
+        <!-- Projet 3 : Virtualisation -->
+        <div class="project-detail-card">
+          <div class="project-tag">Virtualisation</div>
+          <h3>Virtualisation de systèmes avec Oracle VirtualBox</h3>
+
+          <div class="definition-block">
+            <p>
+              <strong>La virtualisation</strong> est une technique qui permet de faire
+              fonctionner plusieurs systèmes d'exploitation « virtuels » sur une seule
+              machine physique, grâce à un logiciel appelé <strong>hyperviseur</strong>.
+              Chaque système virtuel (ou « machine virtuelle ») se comporte comme un
+              ordinateur indépendant, avec son propre système d'exploitation, ses propres
+              ressources et ses propres logiciels.
+            </p>
+          </div>
+
+          <p>
+            Pour ce projet, nous avons utilisé <strong>Oracle VM VirtualBox</strong>, un
+            hyperviseur gratuit qui s'installe directement sur le système d'exploitation
+            de la machine hôte (on parle d'hyperviseur de type 2). VirtualBox alloue une
+            partie des ressources de la machine physique — processeur, mémoire vive,
+            espace disque — à chaque machine virtuelle créée, tout en les isolant les
+            unes des autres.
+          </p>
+          <p>
+            Cette approche permet d'installer et de tester différents systèmes
+            d'exploitation ou configurations serveur sans risquer d'endommager la machine
+            physique, et sans avoir besoin d'acheter du matériel supplémentaire pour
+            chaque test.
+          </p>
+
+          <div class="project-meta">
+            <span class="chip">Oracle VirtualBox</span>
+            <span class="chip">Hyperviseur</span>
+            <span class="chip">Machines virtuelles</span>
+          </div>
+        </div>
+
+        <!-- Projet 4 : Choix d'un serveur -->
+        <div class="project-detail-card">
+          <div class="project-tag">Infrastructure</div>
+          <h3>Le choix d'un serveur</h3>
+
+          <div class="definition-block">
+            <p>
+              <strong>Un serveur</strong> est un ordinateur (ou un logiciel) dont le rôle
+              est de fournir des services — stockage de fichiers, hébergement
+              d'applications, base de données, messagerie... — à d'autres machines,
+              appelées « clients », via un réseau.
+            </p>
+          </div>
+
+          <p>Pour bien choisir un serveur, plusieurs critères doivent être pris en compte :</p>
+          <ul>
+            <li>L'usage prévu et le nombre d'utilisateurs à servir simultanément</li>
+            <li>La puissance du ou des processeurs et la quantité de mémoire vive (RAM)</li>
+            <li>Le type et la capacité de stockage (SSD ou HDD), souvent combinés en RAID pour la sécurité des données</li>
+            <li>La redondance des composants critiques (alimentations, disques) pour limiter les pannes</li>
+            <li>L'évolutivité : la possibilité d'ajouter facilement de la RAM, des disques ou des cartes réseau plus tard</li>
+            <li>Le budget disponible et la consommation énergétique</li>
+          </ul>
+          <p>
+            Un exemple de serveur performant couramment utilisé en entreprise est un
+            serveur rack tel que le <strong>Dell PowerEdge</strong> ou le
+            <strong>HPE ProLiant</strong>, équipés de processeurs de type Xeon, de
+            mémoire ECC (à correction d'erreur) et de plusieurs disques montés en RAID.
+          </p>
+
+          <div class="project-meta">
+            <span class="chip">Infrastructure serveur</span>
+            <span class="chip">Dell PowerEdge</span>
+            <span class="chip">HPE ProLiant</span>
+          </div>
+        </div>
+
+        <!-- Projet 5 : SQL -->
+        <div class="project-detail-card">
+          <div class="project-tag">Base de données</div>
+          <h3>Création et gestion d'une base de données SQL</h3>
+
+          <div class="definition-block">
+            <p>
+              <strong>SQL</strong> (Structured Query Language) est le langage utilisé
+              pour créer, interroger et gérer des bases de données relationnelles. Une
+              base de données relationnelle organise les informations sous forme de
+              <strong>tables</strong>, chaque table étant composée de
+              <strong>colonnes</strong> (les champs, comme le nom ou l'email) et de
+              <strong>lignes</strong> (les enregistrements, une ligne par élément
+              stocké). Une <strong>clé primaire</strong> identifie chaque ligne de
+              manière unique, et une <strong>clé étrangère</strong> permet de créer un
+              lien entre deux tables.
+            </p>
+          </div>
+
+          <p>
+            Pour ce projet, j'ai créé une base de données, défini sa structure et écrit
+            des requêtes pour y insérer et en extraire des données, en utilisant des
+            systèmes de gestion de bases de données (SGBD) relationnels tels que
+            <strong>MySQL</strong> et <strong>PostgreSQL</strong>.
+          </p>
+
+          <h4>Exemple : création d'une table et insertion de données</h4>
+          <pre class="code-block"><span class="cm">-- Création d'une table "etudiants"</span>
+CREATE TABLE etudiants (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nom VARCHAR(50),
+    prenom VARCHAR(50),
+    classe VARCHAR(20)
+);
+
+<span class="cm">-- Insertion d'une donnée dans la table</span>
+INSERT INTO etudiants (nom, prenom, classe)
+VALUES ('El Fellaoui', 'Wassim', 'BTS SIO 2');</pre>
+
+          <h4>Exemple : requête de sélection avec condition</h4>
+          <pre class="code-block"><span class="cm">-- Récupérer tous les étudiants d'une classe donnée</span>
+SELECT nom, prenom
+FROM etudiants
+WHERE classe = 'BTS SIO 2';</pre>
+
+          <div class="project-meta">
+            <span class="chip">SQL</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Modélisation de données</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Wassim El Fellaoui</span>
+      <div class="footer-links">
+        <a href="../contact.html">Contact</a>
+        <a href="../index.html">Accueil</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

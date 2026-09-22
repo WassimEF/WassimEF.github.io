@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Professionnel — Wassim El Fellaoui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="../index.html" class="brand">Wassim <span>El Fellaoui</span></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="../index.html">Accueil</a>
+        <a href="../cv-lettre.html">CV &amp; Lettre</a>
+        <a href="../projets.html" class="active">Projets</a>
+        <a href="../stage.html">Stages</a>
+        <a href="../veille.html">Veille</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="page-header">
+      <div class="wrap">
+        <a href="../projets.html" class="detail-back">← Retour aux projets</a>
+      </div>
+    </div>
+
+    <section style="padding-top:0;">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-number">AP</div>
+          <h2>Atelier Professionnel</h2>
+          <p class="bloc-intro">
+            L'Atelier Professionnel regroupe des projets transverses menés sur toute
+            l'année, en conditions proches du réel : besoin client, cadrage, conception,
+            développement et livraison itérative.
+          </p>
+        </div>
+
+        <div class="project-detail-card">
+          <div class="project-tag">Projet fil rouge — Next.js / PostgreSQL</div>
+          <h3>TechLine Care — Portail interne de gestion des demandes usagers</h3>
+          <p style="color:var(--text-muted); margin-top:-8px;">
+            Projet mené au sein de l'entreprise fictive <strong>TechLine Solutions</strong>
+            (ESN), pour le compte d'un <strong>Centre Médico-Social Municipal (CMS)</strong>,
+            sur 6 séances successives allant du cadrage à la livraison d'un MVP.
+          </p>
+
+          <p>
+            Le CMS reçoit chaque semaine de nombreuses sollicitations (demandes d'aide,
+            questions administratives, orientations) suivies de façon dispersée
+            (carnets, mails, fichiers Excel), ce qui entraîne pertes d'information,
+            doublons et absence de visibilité pour la direction. L'objectif de
+            <strong>TechLine Care</strong> est de fournir un portail interne unique
+            permettant d'enregistrer les demandes, de suivre leur avancement, de
+            répartir le travail entre agents et de garder une trace de chaque action,
+            avec trois rôles applicatifs : <strong>Admin</strong> (gestion des comptes),
+            <strong>Agent</strong> (traitement des demandes) et <strong>Lecture</strong>
+            (consultation seule).
+          </p>
+
+          <h4>Déroulé du projet</h4>
+          <ul>
+            <li>
+              <strong>S1 — Cadrage :</strong> reformulation du besoin client, rédaction
+              d'un backlog de user stories au format
+              <code>US## - En tant que &lt;rôle&gt;, je veux &lt;action&gt; afin de &lt;bénéfice&gt;</code>,
+              priorisation MVP / V2, définition d'une matrice de rôles (droits par
+              fonctionnalité), d'une Definition of Done et des règles de travail Git
+              (une branche par fonctionnalité, Pull Request obligatoire, une review
+              minimum).
+            </li>
+            <li>
+              <strong>S2 — Maquettes et parcours utilisateur :</strong> réalisation de
+              wireframes (sans design ni CSS) pour les écrans du MVP — connexion, liste
+              des demandes, détail, création, administration — puis rédaction de
+              parcours utilisateurs complets (ex. création d'une demande → traitement
+              par un agent → changement de statut → clôture) pour vérifier la
+              cohérence entre les user stories et les écrans.
+            </li>
+            <li>
+              <strong>S3 — Modélisation :</strong> diagramme de cas d'utilisation (par
+              acteur), diagramme de classes UML métier, puis traduction progressive en
+              <strong>MCD</strong>, <strong>MLD</strong> et <strong>MPD</strong> pour
+              préparer la base de données, sans écrire de SQL à ce stade.
+            </li>
+            <li>
+              <strong>S4 — Base de données PostgreSQL :</strong> implémentation du
+              schéma validé par l'architecte (tables <code>roles</code>,
+              <code>users</code>, <code>priorities</code>, <code>statuses</code>,
+              <code>categories</code>, <code>demands</code>, <code>comments</code>,
+              <code>activity_logs</code>) avec des clés primaires en <strong>UUID</strong>,
+              rédaction d'un script <code>schema.sql</code> et d'un script
+              <code>seed.sql</code> injectant un jeu de données réaliste (utilisateurs,
+              demandes à différents statuts, commentaires, journal d'activité).
+            </li>
+            <li>
+              <strong>S5 — Développement de l'application :</strong> initialisation du
+              projet <strong>Next.js</strong> (TypeScript, Tailwind CSS, App Router),
+              mise en place du layout et de la navigation, connexion à PostgreSQL via
+              le driver <code>pg</code>, lecture des demandes (liste et détail), puis
+              CRUD complet (création et modification d'une demande) avec validation des
+              données côté serveur via <strong>Zod</strong> et des API Routes dédiées.
+            </li>
+            <li>
+              <strong>S6 — Consolidation et livraison du MVP1 :</strong> vérification de
+              la séparation stricte entre interface, API et accès aux données,
+              enrichissement de la liste et du détail des demandes par des jointures SQL
+              (affichage des libellés de statut, priorité, catégorie et agent assigné
+              plutôt que de simples identifiants techniques), gestion des cas d'erreur
+              (demande introuvable, base vide, erreur serveur), puis création d'un tag
+              Git <code>v1.0.0-mvp1</code> marquant la version stable livrée.
+            </li>
+          </ul>
+
+          <div class="definition-block">
+            <p>
+              Dans une application <strong>Next.js</strong> structurée proprement,
+              l'interface (pages/composants) ne contient jamais de SQL, les
+              <strong>API Routes</strong> se contentent de recevoir la requête, valider
+              les données et appeler la bonne fonction, et toutes les requêtes SQL sont
+              centralisées dans des fichiers dédiés (<code>lib/db/queries/</code>) — une
+              séparation des responsabilités proche de l'esprit MVC.
+            </p>
+          </div>
+
+          <h4>Exemple : requêtes centralisées pour la lecture des demandes</h4>
+          <pre class="code-block"><span class="cm">// lib/db/queries/demand.queries.ts</span>
+import {db} from "@/lib/db";
+
+export async function findAllDemands() {
+  const result = await db.query(`
+    SELECT id_demand, title, created_at
+    FROM demands
+    ORDER BY created_at DESC
+  `);
+  return result.rows;
+}
+
+export async function findDemandById(id: string) {
+  const result = await db.query(
+    `SELECT id_demand, title, description, created_at
+     FROM demands
+     WHERE id_demand = $1`,
+    [id]
+  );
+  return result.rows[0] ?? null;
+}</pre>
+
+          <p>
+            Les pages du dossier <code>app/(front)/demands</code> se contentent
+            d'appeler ces fonctions et d'afficher le résultat, en gérant proprement les
+            cas d'erreur (page 404 si l'identifiant n'existe pas, message explicite si
+            la base est inaccessible) — sans jamais écrire de requête SQL directement
+            dans le composant.
+          </p>
+
+          <div class="project-meta">
+            <span class="chip">Next.js</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">Tailwind CSS</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Zod</span>
+            <span class="chip">UML</span>
+            <span class="chip">MCD / MLD / MPD</span>
+            <span class="chip">Git / GitLab</span>
+            <span class="chip">Travail en équipe</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Wassim El Fellaoui</span>
+      <div class="footer-links">
+        <a href="../contact.html">Contact</a>
+        <a href="../index.html">Accueil</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
