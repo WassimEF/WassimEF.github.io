@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio — Wassim El Fellaoui
 
 ## Structure du projet
@@ -71,3 +72,7 @@ Ouvre simplement `index.html` dans ton navigateur (double-clic dessus).
 Toutes les couleurs sont centralisées en haut du fichier `css/style.css` dans
 le bloc `:root`. Modifie les valeurs hexadécimales pour changer la palette
 sans toucher au reste du CSS.
+=======
+# WassimEF.github.io
+tu peux
+>>>>>>> 41f69c486a7b143f9f08f41d886eb1427a90b3b8
